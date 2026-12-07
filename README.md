@@ -1,5 +1,5 @@
 <h1 align="center">Hi I'm Shrinivas.</h1>
-<h3 align="center">🚀 Full Stack Developer  · Startup · DSA · Cybersecurity. </h3>
+<h3 align="center">🚀 Full Stack Developer  · DSA · Cybersecurity. </h3>
 
 <p align="center">
   <em>Designing scalable full-stack systems with AI, Cybersecurity Automation Systems and strong system design principles.<br/>Turning research-driven ideas into production-grade solution!</em>
@@ -78,18 +78,10 @@
 
 ---
 
-### 🔍 [Forensic Evidence System](https://github.com/Shrinivas-py/forensic-evidence-system)
-> A system for managing and analyzing forensic evidence in criminal investigations using anomaly detection.
 
-`Python` `Isolation Forest` `React` `Node.js` `MongoDB`
-
----
 
 ## 💼 Experience
 
-**🏢 Founder** — *CapFolio* `2025 – Present`
-- Built an agency covering funded accounts, trading goals, profit targets & stock market insights
-- Guiding beginners through funded challenges, sharing strategies, updates and market insights
 
 **🧑‍💻 Full Stack Developer Intern** — *Codsoft Technologies* `Oct 2024 – Nov 2024`
 - Developed a full-stack task management app using **React.js**, **Node.js**, **Express** & **MongoDB**
